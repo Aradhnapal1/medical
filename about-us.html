@@ -120,31 +120,301 @@
   </div>
 
   <main id="main-content">
-    <!-- CARE THAT MOVES SECTION -->
-    <section class="about-hero wc-fade-up">
-      <div class="wc-container">
-        <div class="about-hero__grid">
-          <div class="about-hero__content">
-            <h2 class="about-hero__title">Care That Moves</h2>
-            <p class="about-hero__desc">At wellcaire, we combine experienced physiotherapists, thoughtful treatment plans, and modern facilities to help you move with greater comfort and confidence. Every care journey is shaped around your needs, goals, and long-term wellbeing.</p>
-            <a href="contact.html" class="wc-outline-btn">Meet Our Team</a>
+    <!-- 1. HERO BANNER -->
+    <section class="about-banner">
+      <div class="about-banner__inner">
+        <div>
+          <nav class="detail-breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span aria-hidden="true">/</span>
+            <span>About Us</span>
+          </nav>
+          <p class="about-banner__eyebrow"><i class="fa-solid fa-heart-pulse" aria-hidden="true"></i> ABOUT WELLCAIRE</p>
+          <h1 class="about-banner__title">Care That <span>Moves You Forward</span></h1>
+          <p class="about-banner__desc">At Wellcaire, we unite experienced physiotherapists, evidence-based rehabilitation protocols, and modern non-invasive wellness therapies to help you move with comfort, strength, and confidence—at our clinic or in the comfort of your home.</p>
+          <div class="physio-hero__actions">
+            <a href="contact.html" class="physio-btn-primary">Book an Appointment →</a>
+            <a href="#our-story" class="physio-btn-secondary">Discover Our Story</a>
           </div>
-          <div class="about-hero__images">
-            <div class="about-hero__img-wrap">
-              <img src="assets/images/about-img-1.jpg" alt="Physiotherapy care session at Wellcaire" />
+          <div class="about-banner__chips">
+            <span class="about-banner__chip"><i class="fa-solid fa-user-doctor" aria-hidden="true"></i> Licensed Clinicians</span>
+            <span class="about-banner__chip"><i class="fa-solid fa-house-medical" aria-hidden="true"></i> Clinic &amp; Home Care</span>
+            <span class="about-banner__chip"><i class="fa-solid fa-sparkles" aria-hidden="true"></i> Holistic Wellness</span>
+          </div>
+        </div>
+
+        <div class="about-banner__media">
+          <div class="about-banner__photo about-banner__photo--tall">
+            <img src="assets/images/about-img-1.jpg" alt="Personalised physiotherapy care session at Wellcaire" />
+          </div>
+          <div class="about-banner__photo about-banner__photo--offset">
+            <img src="assets/images/about-img-2.jpg" alt="Modern Wellcaire recovery and wellness studio" />
+          </div>
+          <div class="about-banner__float">
+            <div class="about-banner__float-icon">
+              <i class="fa-solid fa-award" aria-hidden="true"></i>
             </div>
-            <div class="about-hero__img-wrap about-hero__img-wrap--offset">
-              <img src="assets/images/about-img-2.jpg" alt="Wellcaire wellness facility" />
+            <div>
+              <strong>Patient-Centered Rehab</strong>
+              <span>1-on-1 plans built around your daily goals</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- CUSTOMER TESTIMONIAL + FEATURE IMAGE -->
-    <section class="about-testimonial-section wc-fade-up">
-      <div class="wc-container">
-        <div class="about-testimonial__grid">
+    <!-- 2. TRUST METRICS STRIP -->
+    <section class="wellcaire-trust" aria-label="Wellcaire impact highlights">
+      <div class="wellcaire-trust__inner">
+        <div class="wellcaire-trust__item">
+          <div class="wellcaire-trust__icon">
+            <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <circle cx="24" cy="13" r="5.5" />
+              <circle cx="10.5" cy="17" r="4.5" />
+              <circle cx="37.5" cy="17" r="4.5" />
+              <path d="M13 37v-4c0-6 4.8-10 11-10s11 4 11 10v4" />
+              <path d="M3 36v-4c0-4.5 3-7.5 7.5-7.5 2.1 0 3.9.7 5.2 1.8" />
+              <path d="M45 36v-4c0-4.5-3-7.5-7.5-7.5-2.1 0-3.9.7-5.2 1.8" />
+            </svg>
+          </div>
+          <div class="wellcaire-trust__content">
+            <h3><span class="wellcaire-count" data-target="250">250</span>+</h3>
+            <p>Happy Patients Supported</p>
+            <span class="wellcaire-trust__accent"></span>
+          </div>
+        </div>
+
+        <div class="wellcaire-trust__divider"></div>
+
+        <div class="wellcaire-trust__item">
+          <div class="wellcaire-trust__icon">
+            <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <rect x="9" y="8" width="30" height="36" rx="4" />
+              <path d="M18 8V5h12v3" />
+              <path d="m15 19 3 3 5-6" />
+              <path d="M27 20h6" />
+              <path d="m15 30 3 3 5-6" />
+              <path d="M27 31h6" />
+            </svg>
+          </div>
+          <div class="wellcaire-trust__content">
+            <h3>8 Specialties</h3>
+            <p>Dedicated Physiotherapy Care</p>
+            <span class="wellcaire-trust__accent"></span>
+          </div>
+        </div>
+
+        <div class="wellcaire-trust__divider"></div>
+
+        <div class="wellcaire-trust__item">
+          <div class="wellcaire-trust__icon">
+            <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <circle cx="24" cy="13" r="8" />
+              <path d="M9 42v-5c0-8 6-13 15-13s15 5 15 13v5" />
+              <path d="M9 34H5v-5c0-4 3-7 7-7" />
+              <path d="M39 34h4v-5c0-4-3-7-7-7" />
+              <path d="M17 28v7l7 5 7-5v-7" />
+            </svg>
+          </div>
+          <div class="wellcaire-trust__content">
+            <h3>8 Therapies</h3>
+            <p>Modern Wellness Modalities</p>
+            <span class="wellcaire-trust__accent"></span>
+          </div>
+        </div>
+
+        <div class="wellcaire-trust__divider"></div>
+
+        <div class="wellcaire-trust__item">
+          <div class="wellcaire-trust__icon">
+            <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <path d="M24 41 7 25C-1 16 12 3 22 13l2 3 2-3C36 3 49 16 41 25L24 41Z" />
+              <path d="M5 24h10l5-8 6 17 5-10h12" />
+            </svg>
+          </div>
+          <div class="wellcaire-trust__content">
+            <h3>1-on-1 Focus</h3>
+            <p>Clinic &amp; Home Visits</p>
+            <span class="wellcaire-trust__accent"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. OUR STORY + MISSION & VISION -->
+    <section class="about-story wc-fade-up" id="our-story">
+      <div class="about-story__inner">
+        <div class="about-story__media">
+          <img src="assets/images/about-home-physiotherapy.jpg" alt="Wellcaire specialist working closely with a patient" loading="lazy" />
+          <span class="about-story__tag">Ghaziabad • Clinic &amp; Home Care</span>
+        </div>
+
+        <div>
+          <p class="about-story__eyebrow">OUR STORY &amp; PHILOSOPHY</p>
+          <h2 class="about-story__title">Better Movement Is the Foundation of a <span>Healthier Tomorrow</span></h2>
+          <p class="about-story__text">Wellcaire was founded with a clear purpose: recovery should never feel rushed, generic, or fragmented. Too often, patients bounce between isolated pain treatments without a connected plan to rebuild lasting strength and prevent flare-ups.</p>
+          <p class="about-story__text">By bringing together specialized orthopedic, neurological, sports, women's health, and home physiotherapy alongside restorative wellness modalities, our clinicians treat the root cause—guiding you smoothly from early relief to confident everyday living.</p>
+
+          <div class="about-mv__grid">
+            <article class="about-mv__card">
+              <h3><i class="fa-solid fa-bullseye" aria-hidden="true"></i> Our Mission</h3>
+              <p>Deliver compassionate, evidence-based physiotherapy and restorative wellness tailored to each person's body, pace, and recovery goals.</p>
+            </article>
+            <article class="about-mv__card">
+              <h3><i class="fa-solid fa-eye" aria-hidden="true"></i> Our Vision</h3>
+              <p>Make proactive movement care, safe post-surgical rehab, and modern non-invasive recovery approachable for every household we serve.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CORE VALUES -->
+    <section class="about-values wc-fade-up">
+      <div class="about-values__inner">
+        <div class="physio-section-header" style="padding: 0;">
+          <div class="physio-section-header__inner">
+            <h2 class="physio-section-header__eyebrow">WHAT GUIDES US</h2>
+            <h2 class="physio-section-header__title">Four Pillars Behind Every Session</h2>
+            <p class="physio-section-header__desc">Every assessment, exercise progression, and recovery therapy at Wellcaire is built on four clear clinical commitments.</p>
+          </div>
+        </div>
+
+        <div class="about-values__grid">
+          <article class="about-value-card">
+            <div class="about-value-card__icon"><i class="fa-solid fa-heart-pulse" aria-hidden="true"></i></div>
+            <h3>Patient-First Empathy</h3>
+            <p>We listen carefully to your symptoms, daily routines, and anxieties before designing any therapy plan.</p>
+          </article>
+
+          <article class="about-value-card">
+            <div class="about-value-card__icon"><i class="fa-solid fa-stethoscope" aria-hidden="true"></i></div>
+            <h3>Evidence-Based Care</h3>
+            <p>Treatments follow proven clinical biomechanics, measurable range-of-motion milestones, and safe progression.</p>
+          </article>
+
+          <article class="about-value-card">
+            <div class="about-value-card__icon"><i class="fa-solid fa-spa" aria-hidden="true"></i></div>
+            <h3>Whole-Body Synergy</h3>
+            <p>Combining manual physiotherapy with cryotherapy, red light, sauna, or hydrotherapy accelerates recovery comfort.</p>
+          </article>
+
+          <article class="about-value-card">
+            <div class="about-value-card__icon"><i class="fa-solid fa-shield-heart" aria-hidden="true"></i></div>
+            <h3>Lasting Independence</h3>
+            <p>We teach clear home habits, ergonomics, and strength routines so relief stays with you long after discharge.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. INTEGRATED CARE ECOSYSTEM -->
+    <section class="about-ecosystem wc-fade-up">
+      <div class="about-ecosystem__inner">
+        <div class="physio-section-header" style="padding: 0;">
+          <div class="physio-section-header__inner">
+            <h2 class="physio-section-header__eyebrow">HOW WE HELP YOU</h2>
+            <h2 class="physio-section-header__title">Two Connected Pathways to Recovery</h2>
+            <p class="physio-section-header__desc">Whether healing after surgery, recovering from injury, or investing in proactive vitality, our clinical and wellness services work seamlessly together.</p>
+          </div>
+        </div>
+
+        <div class="about-ecosystem__grid">
+          <article class="about-eco-card about-eco-card--physio">
+            <div>
+              <span class="about-eco-card__eyebrow">CLINICAL REHABILITATION</span>
+              <h3>Physiotherapy Specialties</h3>
+              <p>Structured assessment, hands-on manual therapy, electrotherapy, and progressive functional training tailored to pain relief and mobility restoration.</p>
+              <ul class="about-eco-card__list">
+                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span>Orthopedic &amp; Spine Care</span></li>
+                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span>Sports Injury Rehab</span></li>
+                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span>Post-Surgical Recovery</span></li>
+                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span>Neurological Therapy</span></li>
+                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span>Women's Pelvic Health</span></li>
+                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span>Home Physiotherapy Visits</span></li>
+              </ul>
+            </div>
+            <a href="physiotherapy.html" class="about-eco-card__cta">Explore Physiotherapy <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </article>
+
+          <article class="about-eco-card about-eco-card--wellness">
+            <div>
+              <span class="about-eco-card__eyebrow">PROACTIVE RECOVERY &amp; VITALITY</span>
+              <h3>Advanced Wellness Services</h3>
+              <p>Non-invasive modalities engineered to calm soreness, improve circulation, track metabolic health, and keep active bodies resilient.</p>
+              <ul class="about-eco-card__list">
+                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span>Infrared Sauna Therapy</span></li>
+                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span>Whole &amp; Local Cryotherapy</span></li>
+                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span>Red &amp; NIR Light Therapy</span></li>
+                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span>Lymphatic Compression</span></li>
+                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span>Hydrotherapy &amp; Vibration</span></li>
+                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span>Body Composition Scans</span></li>
+              </ul>
+            </div>
+            <a href="wellness-services.html" class="about-eco-card__cta">Explore Wellness <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. OUR CARE APPROACH -->
+    <section class="about-approach wc-fade-up">
+      <div class="about-approach__inner">
+        <div>
+          <p class="about-story__eyebrow">YOUR CARE JOURNEY</p>
+          <h2 class="about-story__title">What Makes the Wellcaire <span>Experience Different</span></h2>
+          <p class="about-story__text">Every step of your care is transparent, collaborative, and paced around measurable comfort rather than cookie-cutter session checklists.</p>
+
+          <div class="about-approach__steps">
+            <div class="about-approach__step">
+              <div class="about-approach__num">01</div>
+              <div>
+                <h3>Root-Cause Functional Assessment</h3>
+                <p>We examine posture, joint mechanics, movement triggers, and medical history—not just the painful spot.</p>
+              </div>
+            </div>
+            <div class="about-approach__step">
+              <div class="about-approach__num">02</div>
+              <div>
+                <h3>Tailored Recovery Blueprint</h3>
+                <p>You get a clear timeline blending hands-on physiotherapy, supportive modalities, and realistic home goals.</p>
+              </div>
+            </div>
+            <div class="about-approach__step">
+              <div class="about-approach__num">03</div>
+              <div>
+                <h3>Focused 1-on-1 Execution</h3>
+                <p>Your physiotherapist guides technique, modifies intensity on the fly, and tracks progress every visit.</p>
+              </div>
+            </div>
+            <div class="about-approach__step">
+              <div class="about-approach__num">04</div>
+              <div>
+                <h3>Prevention &amp; Wellness Maintenance</h3>
+                <p>Transition confidently into strength conditioning, posture care, and recovery wellness to stay pain-free.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-approach__media">
+          <img src="assets/images/physio-why-choose.png" alt="Guided therapeutic strength training with Wellcaire physiotherapist" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. PATIENT VOICES -->
+    <section class="about-voices wc-fade-up">
+      <div class="about-voices__inner">
+        <div class="physio-section-header" style="padding: 0;">
+          <div class="physio-section-header__inner">
+            <h2 class="physio-section-header__eyebrow">PATIENT VOICES</h2>
+            <h2 class="physio-section-header__title">Trusted by Patients &amp; Families</h2>
+            <p class="physio-section-header__desc">Real experiences from people regaining pain-free movement, athletic readiness, and daily confidence with Wellcaire.</p>
+          </div>
+        </div>
+
+        <div class="about-voices__featured">
           <div class="about-testimonial__card">
             <div class="about-stars" aria-label="5 out of 5 stars">
               <svg viewBox="0 0 576 512" aria-hidden="true"><path d="M259.3 17.8L194 150.2 47.9 171.5c-26.2 3.8-36.7 36.1-17.7 54.6l105.7 103-25 145.5c-4.5 26.3 23.2 46 46.4 33.7L288 439.6l130.7 68.7c23.2 12.2 50.9-7.4 46.4-33.7l-25-145.5 105.7-103c19-18.5 8.5-50.8-17.7-54.6L382 150.2 316.7 17.8c-11.7-23.6-45.6-23.9-57.4 0z"/></svg>
@@ -153,13 +423,99 @@
               <svg viewBox="0 0 576 512" aria-hidden="true"><path d="M259.3 17.8L194 150.2 47.9 171.5c-26.2 3.8-36.7 36.1-17.7 54.6l105.7 103-25 145.5c-4.5 26.3 23.2 46 46.4 33.7L288 439.6l130.7 68.7c23.2 12.2 50.9-7.4 46.4-33.7l-25-145.5 105.7-103c19-18.5 8.5-50.8-17.7-54.6L382 150.2 316.7 17.8c-11.7-23.6-45.6-23.9-57.4 0z"/></svg>
               <svg viewBox="0 0 576 512" aria-hidden="true"><path d="M259.3 17.8L194 150.2 47.9 171.5c-26.2 3.8-36.7 36.1-17.7 54.6l105.7 103-25 145.5c-4.5 26.3 23.2 46 46.4 33.7L288 439.6l130.7 68.7c23.2 12.2 50.9-7.4 46.4-33.7l-25-145.5 105.7-103c19-18.5 8.5-50.8-17.7-54.6L382 150.2 316.7 17.8c-11.7-23.6-45.6-23.9-57.4 0z"/></svg>
             </div>
-            <p class="about-testimonial__quote">“The team listened, tailored my care, and helped me feel confident moving again.”</p>
+            <p class="about-testimonial__quote">“The team listened carefully, tailored my entire knee rehabilitation plan, and helped me feel confident walking stairs pain-free again.”</p>
             <div class="about-testimonial__author">
-              <img src="assets/images/about-testimonial-avatar.jpg" alt="John Doe" />
-              <span>John Doe</span>
+              <img src="assets/images/about-testimonial-avatar.jpg" alt="Rajesh Sharma" />
+              <span>Rajesh Sharma • Post-Surgical Recovery</span>
             </div>
           </div>
-          <div class="about-testimonial__bg" style="background-image: url('assets/images/about-testimonial-bg.jpg');" role="img" aria-label="Physiotherapy wellness session"></div>
+          <div class="about-testimonial__bg" style="background-image: url('assets/images/about-testimonial-bg.jpg');" role="img" aria-label="Physiotherapy wellness session at Wellcaire"></div>
+        </div>
+
+        <div class="about-voices__cards">
+          <article class="about-voice-mini">
+            <div>
+              <div class="about-voice-mini__stars" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+              </div>
+              <p class="about-voice-mini__quote" style="margin-top: 12px;">“Home physiotherapy visits for my father after his hip procedure were punctual, respectful, and made an immediate difference in his balance and confidence.”</p>
+            </div>
+            <div class="about-voice-mini__person">
+              <img src="assets/images/conditions-testimonial-avatar.jpg" alt="Meera Nair" loading="lazy" />
+              <div>
+                <strong>Meera Nair</strong>
+                <span>Home Physiotherapy Caregiver</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="about-voice-mini">
+            <div>
+              <div class="about-voice-mini__stars" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+              </div>
+              <p class="about-voice-mini__quote" style="margin-top: 12px;">“Pairing sports physiotherapy with compression and cryotherapy kept me active through marathon prep without nagging Achilles stiffness.”</p>
+            </div>
+            <div class="about-voice-mini__person">
+              <img src="assets/images/about-testimonial-avatar.jpg" alt="Vikram Mehta" loading="lazy" />
+              <div>
+                <strong>Vikram Mehta</strong>
+                <span>Sports Rehab &amp; Recovery Wellness</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. READY TO START YOUR RECOVERY STRIP -->
+    <section class="wc-recovery-strip">
+      <div class="wc-strip-inner">
+        <div class="wc-strip-image">
+          <img src="assets/images/physio-cta-strip.jpg" alt="Wellcaire physiotherapist consulting with a patient" loading="lazy" />
+        </div>
+
+        <div class="wc-strip-content">
+          <div class="wc-strip-eyebrow"><span></span>TAKE THE NEXT STEP<span></span></div>
+          <h2>Ready to Start <span>Your Recovery?</span></h2>
+          <p class="wc-strip-description">Meet our clinicians at our Tigri, Ghaziabad clinic or schedule a home physiotherapy visit to build a recovery plan centered on your comfort.</p>
+
+          <div class="wc-strip-benefits">
+            <div class="wc-strip-benefit">
+              <div class="wc-strip-icon">
+                <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M12 14v4M10 16h4"/></svg>
+              </div>
+              <span>Book an Appointment</span>
+            </div>
+            <div class="wc-strip-benefit">
+              <div class="wc-strip-icon">
+                <svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+              <span>Consult Our Experts</span>
+            </div>
+            <div class="wc-strip-benefit">
+              <div class="wc-strip-icon">
+                <svg viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8z"/><path d="M3 12h5l2-3 3 6 2-3h6"/></svg>
+              </div>
+              <span>Personalised Recovery Plan</span>
+            </div>
+          </div>
+
+          <div class="wc-strip-actions">
+            <a href="contact.html" class="wc-strip-primary">Book an Appointment <span>→</span></a>
+            <a href="tel:+911204567890" class="wc-strip-secondary">
+              <svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+              Call Us Now
+            </a>
+          </div>
         </div>
       </div>
     </section>
