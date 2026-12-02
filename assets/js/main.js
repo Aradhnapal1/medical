@@ -6,6 +6,7 @@
 
 document.addEventListener('DOMContentLoaded', () => {
   initStickyHeader();
+  initDesktopDropdowns();
   initMobileDrawer();
   initHeroSlider();
   initTrustCounter();
@@ -32,6 +33,26 @@ function initStickyHeader() {
 
   updateHeader();
   window.addEventListener('scroll', updateHeader, { passive: true });
+}
+
+/* 1b. Desktop Dropdown Accessibility */
+function initDesktopDropdowns() {
+  const items = document.querySelectorAll('.site-nav__item--has-dropdown');
+  if (!items.length) return;
+
+  const closeAll = () => {
+    items.forEach((item) => item.classList.remove('is-open'));
+  };
+
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest('.site-nav__item--has-dropdown')) {
+      closeAll();
+    }
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeAll();
+  });
 }
 
 /* 2. Mobile Navigation Drawer */
@@ -61,6 +82,17 @@ function initMobileDrawer() {
 
   drawer.querySelectorAll('a').forEach((link) => {
     link.addEventListener('click', closeDrawer);
+  });
+
+  drawer.querySelectorAll('.mobile-drawer__subtoggle').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const targetId = btn.getAttribute('aria-controls');
+      const sublist = targetId ? document.getElementById(targetId) : null;
+      if (!sublist) return;
+      const expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      sublist.classList.toggle('is-open', !expanded);
+    });
   });
 
   document.addEventListener('keydown', (e) => {

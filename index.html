@@ -25,11 +25,36 @@
         <div class="site-header__nav-wrap">
           <nav class="site-nav" aria-label="Main menu">
             <ul class="site-nav__list">
-              <li><a class="site-nav__link" href="about-us.html">About Us</a></li>
-              <li><a class="site-nav__link" href="physiotherapy.html">Physiotherapy</a></li>
-              <li><a class="site-nav__link" href="wellness-services.html">Wellness Services</a></li>
-              <li><a class="site-nav__link" href="conditions-we-treat.html">Conditions We Treat</a></li>
-              <li><a class="site-nav__link" href="contact.html">Contact</a></li>
+              <li class="site-nav__item"><a class="site-nav__link" href="about-us.html">About Us</a></li>
+              <li class="site-nav__item site-nav__item--has-dropdown">
+                <a class="site-nav__link" href="physiotherapy.html" aria-haspopup="true">Physiotherapy <i class="fa-solid fa-chevron-down site-nav__caret" aria-hidden="true"></i></a>
+                <ul class="site-nav__dropdown" aria-label="Physiotherapy categories">
+                  <li><a class="site-nav__dropdown-link" href="physiotherapy-orthopedic-spine.html"><span>Orthopedic &amp; Spine Physiotherapy</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li>
+                  <li><a class="site-nav__dropdown-link" href="physiotherapy-sports-injury.html"><span>Sports Injury Rehabilitation</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li>
+                  <li><a class="site-nav__dropdown-link" href="physiotherapy-neurological.html"><span>Neurological Rehabilitation</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li>
+                  <li><a class="site-nav__dropdown-link" href="physiotherapy-post-surgical.html"><span>Post-Surgical Rehabilitation</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li>
+                  <li><a class="site-nav__dropdown-link" href="physiotherapy-womens-health.html"><span>Women's Health Physiotherapy</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li>
+                  <li><a class="site-nav__dropdown-link" href="physiotherapy-pediatric-geriatric.html"><span>Pediatric &amp; Geriatric Physiotherapy</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li>
+                  <li><a class="site-nav__dropdown-link" href="physiotherapy-pain-management.html"><span>Pain Management &amp; Advanced Physiotherapy</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li>
+                  <li><a class="site-nav__dropdown-link" href="physiotherapy-home.html"><span>Home Physiotherapy</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li>
+                </ul>
+              </li>
+              <li class="site-nav__item"><a class="site-nav__link" href="wellness-services.html">Wellness Services</a></li>
+              <li class="site-nav__item site-nav__item--has-dropdown">
+                <a class="site-nav__link" href="wellness-infrared-sauna.html" aria-haspopup="true">Machine-Based Wellness <i class="fa-solid fa-chevron-down site-nav__caret" aria-hidden="true"></i></a>
+                <ul class="site-nav__dropdown" aria-label="Machine-Based Wellness services">
+                  <li><a class="site-nav__dropdown-link" href="wellness-infrared-sauna.html"><span>Infrared Sauna Therapy</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li>
+                  <li><a class="site-nav__dropdown-link" href="wellness-cryotherapy.html"><span>Cryotherapy</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li>
+                  <li><a class="site-nav__dropdown-link" href="wellness-red-light.html"><span>Red Light Therapy</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li>
+                  <li><a class="site-nav__dropdown-link" href="wellness-lymphatic-drainage.html"><span>Lymphatic Drainage Therapy</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li>
+                  <li><a class="site-nav__dropdown-link" href="wellness-vibration-therapy.html"><span>Vibration Therapy</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li>
+                  <li><a class="site-nav__dropdown-link" href="wellness-hydrotherapy.html"><span>Hydrotherapy</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li>
+                  <li><a class="site-nav__dropdown-link" href="wellness-ems-stimulation.html"><span>EMS Body Stimulation</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li>
+                  <li><a class="site-nav__dropdown-link" href="wellness-body-composition.html"><span>Body Composition &amp; Metabolic Assessment</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li>
+                </ul>
+              </li>
+              <li class="site-nav__item"><a class="site-nav__link" href="conditions-we-treat.html">Conditions We Treat</a></li>
+              <li class="site-nav__item"><a class="site-nav__link" href="contact.html">Contact</a></li>
             </ul>
           </nav>
 
@@ -59,8 +84,43 @@
     <ul class="mobile-drawer__list">
       <li><a class="mobile-drawer__link is-active" href="index.html">Home</a></li>
       <li><a class="mobile-drawer__link" href="about-us.html">About Us</a></li>
-      <li><a class="mobile-drawer__link" href="physiotherapy.html">Physiotherapy</a></li>
+      <li class="mobile-drawer__group">
+        <div class="mobile-drawer__row">
+          <a class="mobile-drawer__link" href="physiotherapy.html">Physiotherapy</a>
+          <button class="mobile-drawer__subtoggle" type="button" aria-label="Toggle Physiotherapy categories" aria-expanded="false" aria-controls="mobile-sub-physio">
+            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+          </button>
+        </div>
+        <ul class="mobile-drawer__sublist" id="mobile-sub-physio">
+          <li><a class="mobile-drawer__sublink" href="physiotherapy-orthopedic-spine.html">Orthopedic &amp; Spine Physiotherapy</a></li>
+          <li><a class="mobile-drawer__sublink" href="physiotherapy-sports-injury.html">Sports Injury Rehabilitation</a></li>
+          <li><a class="mobile-drawer__sublink" href="physiotherapy-neurological.html">Neurological Rehabilitation</a></li>
+          <li><a class="mobile-drawer__sublink" href="physiotherapy-post-surgical.html">Post-Surgical Rehabilitation</a></li>
+          <li><a class="mobile-drawer__sublink" href="physiotherapy-womens-health.html">Women's Health Physiotherapy</a></li>
+          <li><a class="mobile-drawer__sublink" href="physiotherapy-pediatric-geriatric.html">Pediatric &amp; Geriatric Physiotherapy</a></li>
+          <li><a class="mobile-drawer__sublink" href="physiotherapy-pain-management.html">Pain Management &amp; Advanced Physiotherapy</a></li>
+          <li><a class="mobile-drawer__sublink" href="physiotherapy-home.html">Home Physiotherapy</a></li>
+        </ul>
+      </li>
       <li><a class="mobile-drawer__link" href="wellness-services.html">Wellness Services</a></li>
+      <li class="mobile-drawer__group">
+        <div class="mobile-drawer__row">
+          <a class="mobile-drawer__link" href="wellness-infrared-sauna.html">Machine-Based Wellness</a>
+          <button class="mobile-drawer__subtoggle" type="button" aria-label="Toggle Machine-Based Wellness services" aria-expanded="false" aria-controls="mobile-sub-wellness">
+            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+          </button>
+        </div>
+        <ul class="mobile-drawer__sublist" id="mobile-sub-wellness">
+          <li><a class="mobile-drawer__sublink" href="wellness-infrared-sauna.html">Infrared Sauna Therapy</a></li>
+          <li><a class="mobile-drawer__sublink" href="wellness-cryotherapy.html">Cryotherapy</a></li>
+          <li><a class="mobile-drawer__sublink" href="wellness-red-light.html">Red Light Therapy</a></li>
+          <li><a class="mobile-drawer__sublink" href="wellness-lymphatic-drainage.html">Lymphatic Drainage Therapy</a></li>
+          <li><a class="mobile-drawer__sublink" href="wellness-vibration-therapy.html">Vibration Therapy</a></li>
+          <li><a class="mobile-drawer__sublink" href="wellness-hydrotherapy.html">Hydrotherapy</a></li>
+          <li><a class="mobile-drawer__sublink" href="wellness-ems-stimulation.html">EMS Body Stimulation</a></li>
+          <li><a class="mobile-drawer__sublink" href="wellness-body-composition.html">Body Composition &amp; Metabolic Assessment</a></li>
+        </ul>
+      </li>
       <li><a class="mobile-drawer__link" href="conditions-we-treat.html">Conditions We Treat</a></li>
       <li><a class="mobile-drawer__link" href="contact.html">Contact</a></li>
     </ul>
@@ -206,7 +266,7 @@
 
       <div class="wc-grid">
         <article class="wc-card">
-          <a href="physiotherapy.html" class="wc-card-link">
+          <a href="physiotherapy-orthopedic-spine.html" class="wc-card-link">
             <div class="wc-card-img-wrap">
               <img src="assets/images/cat-orthopedic-spine.jpg" alt="Orthopedic &amp; Spine Physiotherapy" loading="lazy" />
               <div class="wc-card-icon">
@@ -225,7 +285,7 @@
         </article>
 
         <article class="wc-card">
-          <a href="physiotherapy.html" class="wc-card-link">
+          <a href="physiotherapy-sports-injury.html" class="wc-card-link">
             <div class="wc-card-img-wrap">
               <img src="assets/images/cat-sports-injury.jpg" alt="Sports Injury Rehabilitation" loading="lazy" />
               <div class="wc-card-icon">
@@ -244,7 +304,7 @@
         </article>
 
         <article class="wc-card">
-          <a href="physiotherapy.html" class="wc-card-link">
+          <a href="physiotherapy-neurological.html" class="wc-card-link">
             <div class="wc-card-img-wrap">
               <img src="assets/images/cat-neurological.jpg" alt="Neurological Rehabilitation" loading="lazy" />
               <div class="wc-card-icon">
@@ -263,7 +323,7 @@
         </article>
 
         <article class="wc-card">
-          <a href="physiotherapy.html" class="wc-card-link">
+          <a href="physiotherapy-post-surgical.html" class="wc-card-link">
             <div class="wc-card-img-wrap">
               <img src="assets/images/cat-post-surgical.jpg" alt="Post-Surgical Rehabilitation" loading="lazy" />
               <div class="wc-card-icon">
@@ -282,7 +342,7 @@
         </article>
 
         <article class="wc-card">
-          <a href="physiotherapy.html" class="wc-card-link">
+          <a href="physiotherapy-womens-health.html" class="wc-card-link">
             <div class="wc-card-img-wrap">
               <img src="assets/images/cat-womens-health.jpg" alt="Women's Health Physiotherapy" loading="lazy" />
               <div class="wc-card-icon">
@@ -301,7 +361,7 @@
         </article>
 
         <article class="wc-card">
-          <a href="physiotherapy.html" class="wc-card-link">
+          <a href="physiotherapy-pediatric-geriatric.html" class="wc-card-link">
             <div class="wc-card-img-wrap">
               <img src="assets/images/cat-pediatric-geriatric.jpg" alt="Pediatric &amp; Geriatric Physiotherapy" loading="lazy" />
               <div class="wc-card-icon">
@@ -320,7 +380,7 @@
         </article>
 
         <article class="wc-card">
-          <a href="conditions-we-treat.html" class="wc-card-link">
+          <a href="physiotherapy-pain-management.html" class="wc-card-link">
             <div class="wc-card-img-wrap">
               <img src="assets/images/cat-pain-management.jpg" alt="Pain Management &amp; Advanced Physiotherapy" loading="lazy" />
               <div class="wc-card-icon">
@@ -339,7 +399,7 @@
         </article>
 
         <article class="wc-card">
-          <a href="contact.html" class="wc-card-link">
+          <a href="physiotherapy-home.html" class="wc-card-link">
             <div class="wc-card-img-wrap">
               <img src="assets/images/about-home-physiotherapy.jpg" alt="Home Physiotherapy" loading="lazy" />
               <div class="wc-card-icon">
