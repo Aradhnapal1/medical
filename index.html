@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WELLCAIRE – Expert Physiotherapy, Rehabilitation &amp; Wellness Care for Better Movement and a Healthier Life.</title>
+  <link rel="icon" href="assets/images/favicon.png" sizes="150x150" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- STICKY HEADER -->
+  <header class="site-header">
+    <div class="site-header__bar">
+      <div class="site-header__inner">
+        <a href="index.html" class="site-header__logo" aria-label="Wellcaire Home">
+          <img src="assets/images/logo.png" alt="Wellcaire Healthcare Wellness Logo" width="163" height="54" />
+        </a>
+
+        <div class="site-header__nav-wrap">
+          <nav class="site-nav" aria-label="Main menu">
+            <ul class="site-nav__list">
+              <li><a class="site-nav__link" href="about-us.html">About Us</a></li>
+              <li><a class="site-nav__link" href="physiotherapy.html">Physiotherapy</a></li>
+              <li><a class="site-nav__link" href="wellness-services.html">Wellness Services</a></li>
+              <li><a class="site-nav__link" href="conditions-we-treat.html">Conditions We Treat</a></li>
+              <li><a class="site-nav__link" href="contact.html">Contact</a></li>
+            </ul>
+          </nav>
+
+          <a href="contact.html" class="wellcaire-book-appointment" aria-label="Book an Appointment">Book Appointment</a>
+
+          <button class="site-header__toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M4 7.5h16v1.5H4z"></path>
+              <path d="M4 15h16v1.5H4z"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE MENU DRAWER -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true" role="dialog" aria-label="Mobile menu">
+    <div class="mobile-drawer__head">
+      <img src="assets/images/logo.png" alt="Wellcaire Logo" />
+      <button class="mobile-drawer__close" type="button" aria-label="Close menu">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+          <path d="m13.06 12 6.47-6.47-1.06-1.06L12 10.94 5.53 4.47 4.47 5.53 10.94 12l-6.47 6.47 1.06 1.06L12 13.06l6.47 6.47 1.06-1.06L13.06 12Z"></path>
+        </svg>
+      </button>
+    </div>
+    <ul class="mobile-drawer__list">
+      <li><a class="mobile-drawer__link is-active" href="index.html">Home</a></li>
+      <li><a class="mobile-drawer__link" href="about-us.html">About Us</a></li>
+      <li><a class="mobile-drawer__link" href="physiotherapy.html">Physiotherapy</a></li>
+      <li><a class="mobile-drawer__link" href="wellness-services.html">Wellness Services</a></li>
+      <li><a class="mobile-drawer__link" href="conditions-we-treat.html">Conditions We Treat</a></li>
+      <li><a class="mobile-drawer__link" href="contact.html">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="wellcaire-book-appointment mobile-drawer__cta">Book Appointment</a>
+  </div>
+
+  <main id="main-content">
+    <!-- 1. HERO SLIDER -->
+    <section class="ws-459b5197-slider" data-autoplay="true" data-duration="5000" data-transition="800" data-pause-hover="true" aria-label="Wellcaire Featured Highlights">
+      <div class="ws-459b5197-slides-container">
+        <div class="ws-459b5197-slide is-active" data-index="0">
+          <picture class="ws-459b5197-picture">
+            <source media="(max-width: 767px)" srcset="assets/images/slider-1-mobile.png" />
+            <img src="assets/images/slider-1-desktop.png" alt="Personalised Physiotherapy Care" loading="eager" />
+          </picture>
+        </div>
+        <div class="ws-459b5197-slide" data-index="1">
+          <picture class="ws-459b5197-picture">
+            <source media="(max-width: 767px)" srcset="assets/images/slider-2-mobile.png" />
+            <img src="assets/images/slider-2-desktop.png" alt="Balance your mind. Fuel your life." loading="lazy" />
+          </picture>
+        </div>
+        <div class="ws-459b5197-slide" data-index="2">
+          <picture class="ws-459b5197-picture">
+            <source media="(max-width: 767px)" srcset="assets/images/slider-3-mobile.png" />
+            <img src="assets/images/slider-3-desktop.png" alt="Rehabilitation is not just recovery, it's renewal." loading="lazy" />
+          </picture>
+        </div>
+      </div>
+
+      <button class="ws-459b5197-arrow ws-prev" type="button" aria-label="Previous slide">
+        <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+      </button>
+      <button class="ws-459b5197-arrow ws-next" type="button" aria-label="Next slide">
+        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+      </button>
+
+      <div class="ws-459b5197-dots">
+        <button class="ws-459b5197-dot is-active" type="button" aria-label="Go to slide 1" data-index="0"></button>
+        <button class="ws-459b5197-dot" type="button" aria-label="Go to slide 2" data-index="1"></button>
+        <button class="ws-459b5197-dot" type="button" aria-label="Go to slide 3" data-index="2"></button>
+      </div>
+    </section>
+
+    <!-- 2. WELLCAIRE TRUST BAR -->
+    <section class="wellcaire-trust" aria-label="Wellcaire care highlights">
+      <div class="wellcaire-trust__inner">
+        <div class="wellcaire-trust__item">
+          <div class="wellcaire-trust__icon">
+            <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <circle cx="24" cy="13" r="5.5" />
+              <circle cx="10.5" cy="17" r="4.5" />
+              <circle cx="37.5" cy="17" r="4.5" />
+              <path d="M13 37v-4c0-6 4.8-10 11-10s11 4 11 10v4" />
+              <path d="M3 36v-4c0-4.5 3-7.5 7.5-7.5 2.1 0 3.9.7 5.2 1.8" />
+              <path d="M45 36v-4c0-4.5-3-7.5-7.5-7.5-2.1 0-3.9.7-5.2 1.8" />
+            </svg>
+          </div>
+          <div class="wellcaire-trust__content">
+            <h3><span class="wellcaire-count" data-target="250">250</span>+</h3>
+            <p>Happy Patients</p>
+            <span class="wellcaire-trust__accent"></span>
+          </div>
+        </div>
+
+        <div class="wellcaire-trust__divider"></div>
+
+        <div class="wellcaire-trust__item">
+          <div class="wellcaire-trust__icon">
+            <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <rect x="9" y="8" width="30" height="36" rx="4" />
+              <path d="M18 8V5h12v3" />
+              <path d="m15 19 3 3 5-6" />
+              <path d="M27 20h6" />
+              <path d="m15 30 3 3 5-6" />
+              <path d="M27 31h6" />
+            </svg>
+          </div>
+          <div class="wellcaire-trust__content">
+            <h3>Personalised</h3>
+            <p>Treatment Plans</p>
+            <span class="wellcaire-trust__accent"></span>
+          </div>
+        </div>
+
+        <div class="wellcaire-trust__divider"></div>
+
+        <div class="wellcaire-trust__item">
+          <div class="wellcaire-trust__icon">
+            <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <circle cx="24" cy="13" r="8" />
+              <path d="M9 42v-5c0-8 6-13 15-13s15 5 15 13v5" />
+              <path d="M9 34H5v-5c0-4 3-7 7-7" />
+              <path d="M39 34h4v-5c0-4-3-7-7-7" />
+              <path d="M17 28v7l7 5 7-5v-7" />
+            </svg>
+          </div>
+          <div class="wellcaire-trust__content">
+            <h3>Expert Care</h3>
+            <p>Patient-Focused Approach</p>
+            <span class="wellcaire-trust__accent"></span>
+          </div>
+        </div>
+
+        <div class="wellcaire-trust__divider"></div>
+
+        <div class="wellcaire-trust__item">
+          <div class="wellcaire-trust__icon">
+            <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <path d="M24 41 7 25C-1 16 12 3 22 13l2 3 2-3C36 3 49 16 41 25L24 41Z" />
+              <path d="M5 24h10l5-8 6 17 5-10h12" />
+            </svg>
+          </div>
+          <div class="wellcaire-trust__content">
+            <h3>Holistic Care</h3>
+            <p>Movement &amp; Wellness</p>
+            <span class="wellcaire-trust__accent"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ABOUT WELLCAIRE SECTION -->
+    <section class="wc-home-about">
+      <div class="wc-home-about__media">
+        <img src="assets/images/about-home-physiotherapy.jpg" alt="Home Physiotherapy at Wellcaire" width="1536" height="1024" loading="eager" />
+      </div>
+      <div class="wc-home-about__content">
+        <h3 class="wc-home-about__eyebrow">ABOUT WELLCAIRE</h3>
+        <h2 class="wc-home-about__title">Care That Puts You First</h2>
+        <p class="wc-home-about__desc">At WELLCAIRE, we believe better movement is the foundation of a healthier life. Our patient-focused approach combines personalised physiotherapy, rehabilitation and wellness care to help individuals improve mobility, manage pain and work towards their recovery goals.</p>
+        <a href="about-us.html" class="wc-home-about__btn">Read Our Story</a>
+      </div>
+    </section>
+
+    <!-- 4. EXPLORE OUR CARE CATEGORIES (8 CARDS) -->
+    <section class="wc-categories-dc12377b">
+      <div class="wc-header">
+        <div class="wc-eyebrow">PERSONALISED CARE FOR A HEALTHIER YOU</div>
+        <h2 class="wc-title">Explore Our <span class="wc-highlight">Care Categories</span></h2>
+        <p class="wc-desc">From pain relief to rehabilitation, discover specialised care that supports your movement, recovery and overall well-being.</p>
+      </div>
+
+      <div class="wc-grid">
+        <article class="wc-card">
+          <a href="physiotherapy.html" class="wc-card-link">
+            <div class="wc-card-img-wrap">
+              <img src="assets/images/cat-orthopedic-spine.jpg" alt="Orthopedic &amp; Spine Physiotherapy" loading="lazy" />
+              <div class="wc-card-icon">
+                <svg viewBox="0 0 512 512" aria-hidden="true"><path d="M320.2 243.8l-49.7 99.4c-6 12.1-23.4 11.7-28.9-.6l-56.9-126.3-30 71.7H60.6l182.5 186.5c7.1 7.3 18.6 7.3 25.7 0L451.4 288H342.3l-22.1-44.2zM473.7 73.9l-2.4-2.5c-51.5-52.6-135.8-52.6-187.4 0L256 100l-27.9-28.5c-51.5-52.7-135.9-52.7-187.4 0l-2.4 2.4C-10.4 123.7-12.5 203 31 256h102.4l35.9-86.2c5.4-12.9 23.6-13.2 29.4-.4l58.2 129.3 49-97.9c5.9-11.8 22.7-11.8 28.6 0l27.6 55.2H481c43.5-53 41.4-132.3-7.3-182.1z"/></svg>
+              </div>
+            </div>
+            <div class="wc-card-content">
+              <h3 class="wc-card-title">Orthopedic &amp; Spine Physiotherapy</h3>
+              <p class="wc-card-desc">Back pain, neck pain, knee pain, sciatica, slip disc, arthritis aur frozen shoulder.</p>
+              <div class="wc-card-cta">
+                <span>Explore Services</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </div>
+            </div>
+          </a>
+        </article>
+
+        <article class="wc-card">
+          <a href="physiotherapy.html" class="wc-card-link">
+            <div class="wc-card-img-wrap">
+              <img src="assets/images/cat-sports-injury.jpg" alt="Sports Injury Rehabilitation" loading="lazy" />
+              <div class="wc-card-icon">
+                <svg viewBox="0 0 512 512" aria-hidden="true"><path d="M320.2 243.8l-49.7 99.4c-6 12.1-23.4 11.7-28.9-.6l-56.9-126.3-30 71.7H60.6l182.5 186.5c7.1 7.3 18.6 7.3 25.7 0L451.4 288H342.3l-22.1-44.2zM473.7 73.9l-2.4-2.5c-51.5-52.6-135.8-52.6-187.4 0L256 100l-27.9-28.5c-51.5-52.7-135.9-52.7-187.4 0l-2.4 2.4C-10.4 123.7-12.5 203 31 256h102.4l35.9-86.2c5.4-12.9 23.6-13.2 29.4-.4l58.2 129.3 49-97.9c5.9-11.8 22.7-11.8 28.6 0l27.6 55.2H481c43.5-53 41.4-132.3-7.3-182.1z"/></svg>
+              </div>
+            </div>
+            <div class="wc-card-content">
+              <h3 class="wc-card-title">Sports Injury Rehabilitation</h3>
+              <p class="wc-card-desc">ACL/PCL injuries, muscle strains, ligament injuries, ankle sprains aur sports recovery.</p>
+              <div class="wc-card-cta">
+                <span>Explore Services</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </div>
+            </div>
+          </a>
+        </article>
+
+        <article class="wc-card">
+          <a href="physiotherapy.html" class="wc-card-link">
+            <div class="wc-card-img-wrap">
+              <img src="assets/images/cat-neurological.jpg" alt="Neurological Rehabilitation" loading="lazy" />
+              <div class="wc-card-icon">
+                <svg viewBox="0 0 512 512" aria-hidden="true"><path d="M320.2 243.8l-49.7 99.4c-6 12.1-23.4 11.7-28.9-.6l-56.9-126.3-30 71.7H60.6l182.5 186.5c7.1 7.3 18.6 7.3 25.7 0L451.4 288H342.3l-22.1-44.2zM473.7 73.9l-2.4-2.5c-51.5-52.6-135.8-52.6-187.4 0L256 100l-27.9-28.5c-51.5-52.7-135.9-52.7-187.4 0l-2.4 2.4C-10.4 123.7-12.5 203 31 256h102.4l35.9-86.2c5.4-12.9 23.6-13.2 29.4-.4l58.2 129.3 49-97.9c5.9-11.8 22.7-11.8 28.6 0l27.6 55.2H481c43.5-53 41.4-132.3-7.3-182.1z"/></svg>
+              </div>
+            </div>
+            <div class="wc-card-content">
+              <h3 class="wc-card-title">Neurological Rehabilitation</h3>
+              <p class="wc-card-desc">Stroke rehabilitation, Parkinson's care, gait training, balance aur coordination.</p>
+              <div class="wc-card-cta">
+                <span>Explore Services</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </div>
+            </div>
+          </a>
+        </article>
+
+        <article class="wc-card">
+          <a href="physiotherapy.html" class="wc-card-link">
+            <div class="wc-card-img-wrap">
+              <img src="assets/images/cat-post-surgical.jpg" alt="Post-Surgical Rehabilitation" loading="lazy" />
+              <div class="wc-card-icon">
+                <svg viewBox="0 0 512 512" aria-hidden="true"><path d="M320.2 243.8l-49.7 99.4c-6 12.1-23.4 11.7-28.9-.6l-56.9-126.3-30 71.7H60.6l182.5 186.5c7.1 7.3 18.6 7.3 25.7 0L451.4 288H342.3l-22.1-44.2zM473.7 73.9l-2.4-2.5c-51.5-52.6-135.8-52.6-187.4 0L256 100l-27.9-28.5c-51.5-52.7-135.9-52.7-187.4 0l-2.4 2.4C-10.4 123.7-12.5 203 31 256h102.4l35.9-86.2c5.4-12.9 23.6-13.2 29.4-.4l58.2 129.3 49-97.9c5.9-11.8 22.7-11.8 28.6 0l27.6 55.2H481c43.5-53 41.4-132.3-7.3-182.1z"/></svg>
+              </div>
+            </div>
+            <div class="wc-card-content">
+              <h3 class="wc-card-title">Post-Surgical Rehabilitation</h3>
+              <p class="wc-card-desc">Knee/hip replacement, spine surgery, ACL surgery aur post-fracture recovery.</p>
+              <div class="wc-card-cta">
+                <span>Explore Services</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </div>
+            </div>
+          </a>
+        </article>
+
+        <article class="wc-card">
+          <a href="physiotherapy.html" class="wc-card-link">
+            <div class="wc-card-img-wrap">
+              <img src="assets/images/cat-womens-health.jpg" alt="Women's Health Physiotherapy" loading="lazy" />
+              <div class="wc-card-icon">
+                <svg viewBox="0 0 512 512" aria-hidden="true"><path d="M320.2 243.8l-49.7 99.4c-6 12.1-23.4 11.7-28.9-.6l-56.9-126.3-30 71.7H60.6l182.5 186.5c7.1 7.3 18.6 7.3 25.7 0L451.4 288H342.3l-22.1-44.2zM473.7 73.9l-2.4-2.5c-51.5-52.6-135.8-52.6-187.4 0L256 100l-27.9-28.5c-51.5-52.7-135.9-52.7-187.4 0l-2.4 2.4C-10.4 123.7-12.5 203 31 256h102.4l35.9-86.2c5.4-12.9 23.6-13.2 29.4-.4l58.2 129.3 49-97.9c5.9-11.8 22.7-11.8 28.6 0l27.6 55.2H481c43.5-53 41.4-132.3-7.3-182.1z"/></svg>
+              </div>
+            </div>
+            <div class="wc-card-content">
+              <h3 class="wc-card-title">Women's Health Physiotherapy</h3>
+              <p class="wc-card-desc">Child development, elderly mobility, fall prevention aur age-related weakness.</p>
+              <div class="wc-card-cta">
+                <span>Explore Services</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </div>
+            </div>
+          </a>
+        </article>
+
+        <article class="wc-card">
+          <a href="physiotherapy.html" class="wc-card-link">
+            <div class="wc-card-img-wrap">
+              <img src="assets/images/cat-pediatric-geriatric.jpg" alt="Pediatric &amp; Geriatric Physiotherapy" loading="lazy" />
+              <div class="wc-card-icon">
+                <svg viewBox="0 0 512 512" aria-hidden="true"><path d="M320.2 243.8l-49.7 99.4c-6 12.1-23.4 11.7-28.9-.6l-56.9-126.3-30 71.7H60.6l182.5 186.5c7.1 7.3 18.6 7.3 25.7 0L451.4 288H342.3l-22.1-44.2zM473.7 73.9l-2.4-2.5c-51.5-52.6-135.8-52.6-187.4 0L256 100l-27.9-28.5c-51.5-52.7-135.9-52.7-187.4 0l-2.4 2.4C-10.4 123.7-12.5 203 31 256h102.4l35.9-86.2c5.4-12.9 23.6-13.2 29.4-.4l58.2 129.3 49-97.9c5.9-11.8 22.7-11.8 28.6 0l27.6 55.2H481c43.5-53 41.4-132.3-7.3-182.1z"/></svg>
+              </div>
+            </div>
+            <div class="wc-card-content">
+              <h3 class="wc-card-title">Pediatric &amp; Geriatric Physiotherapy</h3>
+              <p class="wc-card-desc">Child development, elderly mobility, fall prevention aur age-related weakness.</p>
+              <div class="wc-card-cta">
+                <span>Explore Services</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </div>
+            </div>
+          </a>
+        </article>
+
+        <article class="wc-card">
+          <a href="conditions-we-treat.html" class="wc-card-link">
+            <div class="wc-card-img-wrap">
+              <img src="assets/images/cat-pain-management.jpg" alt="Pain Management &amp; Advanced Physiotherapy" loading="lazy" />
+              <div class="wc-card-icon">
+                <svg viewBox="0 0 512 512" aria-hidden="true"><path d="M320.2 243.8l-49.7 99.4c-6 12.1-23.4 11.7-28.9-.6l-56.9-126.3-30 71.7H60.6l182.5 186.5c7.1 7.3 18.6 7.3 25.7 0L451.4 288H342.3l-22.1-44.2zM473.7 73.9l-2.4-2.5c-51.5-52.6-135.8-52.6-187.4 0L256 100l-27.9-28.5c-51.5-52.7-135.9-52.7-187.4 0l-2.4 2.4C-10.4 123.7-12.5 203 31 256h102.4l35.9-86.2c5.4-12.9 23.6-13.2 29.4-.4l58.2 129.3 49-97.9c5.9-11.8 22.7-11.8 28.6 0l27.6 55.2H481c43.5-53 41.4-132.3-7.3-182.1z"/></svg>
+              </div>
+            </div>
+            <div class="wc-card-content">
+              <h3 class="wc-card-title">Pain Management &amp; Advanced Physiotherapy</h3>
+              <p class="wc-card-desc">Chronic pain, myofascial pain, dry needling, manual therapy, posture correction aur flexibility.</p>
+              <div class="wc-card-cta">
+                <span>Explore Services</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </div>
+            </div>
+          </a>
+        </article>
+
+        <article class="wc-card">
+          <a href="contact.html" class="wc-card-link">
+            <div class="wc-card-img-wrap">
+              <img src="assets/images/about-home-physiotherapy.jpg" alt="Home Physiotherapy" loading="lazy" />
+              <div class="wc-card-icon">
+                <svg viewBox="0 0 512 512" aria-hidden="true"><path d="M320.2 243.8l-49.7 99.4c-6 12.1-23.4 11.7-28.9-.6l-56.9-126.3-30 71.7H60.6l182.5 186.5c7.1 7.3 18.6 7.3 25.7 0L451.4 288H342.3l-22.1-44.2zM473.7 73.9l-2.4-2.5c-51.5-52.6-135.8-52.6-187.4 0L256 100l-27.9-28.5c-51.5-52.7-135.9-52.7-187.4 0l-2.4 2.4C-10.4 123.7-12.5 203 31 256h102.4l35.9-86.2c5.4-12.9 23.6-13.2 29.4-.4l58.2 129.3 49-97.9c5.9-11.8 22.7-11.8 28.6 0l27.6 55.2H481c43.5-53 41.4-132.3-7.3-182.1z"/></svg>
+              </div>
+            </div>
+            <div class="wc-card-content">
+              <h3 class="wc-card-title">Home Physiotherapy</h3>
+              <p class="wc-card-desc">Home visits, elderly home care, post-surgical rehabilitation aur home pain management.</p>
+              <div class="wc-card-cta">
+                <span>Explore Services</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </div>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. OUR SERVICES CONTINUOUS MARQUEE -->
+    <section class="wc-services" aria-labelledby="wc-services-heading">
+      <header class="wc-services__header">
+        <p class="wc-services__eyebrow">EXPERT CARE FOR A HEALTHIER YOU</p>
+        <h2 class="wc-services__title" id="wc-services-heading">Our <span>Services</span></h2>
+        <p class="wc-services__description">Comprehensive physiotherapy care tailored to your needs. Explore our range of specialised services below.</p>
+      </header>
+
+      <div class="wc-services__viewport">
+        <div class="wc-services__track">
+          <div class="wc-services__group">
+            <a class="wc-service-card" href="conditions-we-treat.html">
+              <span class="wc-service-icon" aria-hidden="true"><i class="fa-solid fa-bone"></i></span>
+              <h3 class="wc-service-title">Back Pain &amp; Sciatica</h3>
+            </a>
+            <a class="wc-service-card" href="physiotherapy.html">
+              <span class="wc-service-icon" aria-hidden="true"><i class="fa-solid fa-person"></i></span>
+              <h3 class="wc-service-title">Shoulder Rehabilitation</h3>
+            </a>
+            <a class="wc-service-card" href="physiotherapy.html">
+              <span class="wc-service-icon" aria-hidden="true"><i class="fa-solid fa-person-walking"></i></span>
+              <h3 class="wc-service-title">Knee Rehabilitation</h3>
+            </a>
+            <a class="wc-service-card" href="conditions-we-treat.html">
+              <span class="wc-service-icon" aria-hidden="true"><i class="fa-solid fa-head-side-virus"></i></span>
+              <h3 class="wc-service-title">Neck Pain &amp; Headaches</h3>
+            </a>
+            <a class="wc-service-card" href="physiotherapy.html">
+              <span class="wc-service-icon" aria-hidden="true"><i class="fa-solid fa-heart-pulse"></i></span>
+              <h3 class="wc-service-title">Post-Surgical Rehabilitation</h3>
+            </a>
+            <a class="wc-service-card" href="physiotherapy.html">
+              <span class="wc-service-icon" aria-hidden="true"><i class="fa-solid fa-person-running"></i></span>
+              <h3 class="wc-service-title">Sports Injury Rehabilitation</h3>
+            </a>
+            <a class="wc-service-card" href="conditions-we-treat.html">
+              <span class="wc-service-icon" aria-hidden="true"><i class="fa-solid fa-ear-listen"></i></span>
+              <h3 class="wc-service-title">Vertigo &amp; Balance</h3>
+            </a>
+            <a class="wc-service-card" href="wellness-services.html">
+              <span class="wc-service-icon" aria-hidden="true"><i class="fa-solid fa-chair"></i></span>
+              <h3 class="wc-service-title">Workplace &amp; Return to Work</h3>
+            </a>
+            <a class="wc-service-card" href="conditions-we-treat.html">
+              <span class="wc-service-icon" aria-hidden="true"><i class="fa-solid fa-bone"></i></span>
+              <h3 class="wc-service-title">Slip Disc Treatment</h3>
+            </a>
+            <a class="wc-service-card" href="physiotherapy.html">
+              <span class="wc-service-icon" aria-hidden="true"><i class="fa-solid fa-brain"></i></span>
+              <h3 class="wc-service-title">Neurological Rehabilitation</h3>
+            </a>
+            <a class="wc-service-card" href="physiotherapy.html">
+              <span class="wc-service-icon" aria-hidden="true"><i class="fa-solid fa-person-dress"></i></span>
+              <h3 class="wc-service-title">Pelvic Health</h3>
+            </a>
+            <a class="wc-service-card" href="contact.html">
+              <span class="wc-service-icon" aria-hidden="true"><i class="fa-solid fa-house-medical"></i></span>
+              <h3 class="wc-service-title">Home Physiotherapy</h3>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. ADVANCED WELLNESS SOLUTIONS -->
+    <section class="wc-home-wellness">
+      <div class="wc-home-wellness__content">
+        <h3 class="wc-home-wellness__eyebrow">ADVANCED WELLNESS SOLUTIONS</h3>
+        <h2 class="wc-home-wellness__title">Wellness Beyond<br />the Ordinary.</h2>
+        <p class="wc-home-wellness__desc">Experience advanced, non-invasive wellness technologies designed to help you relax, rejuvenate and feel your best — because your well-being deserves more.</p>
+
+        <div class="wc-benefits" aria-label="Wellcaire wellness benefits">
+          <div class="wc-benefits__grid">
+            <div class="wc-benefit" tabindex="0">
+              <div class="wc-benefit__icon">
+                <svg viewBox="0 0 32 32" aria-hidden="true">
+                  <path d="M16 15.5C12.5 13.7 9 10.8 10 7.8c.6-2 3.5-2.4 5-.5.5.7.8 1.7 1 2.7"/>
+                  <path d="M16 15.5c3.5-1.8 7-4.7 6-7.7-.6-2-3.5-2.4-5-.5-.5.7-.8 1.7-1 2.7"/>
+                  <path d="M16 15.5c-4-.4-8 .1-8.5 3.1-.4 2.4 2 4.2 4.4 3.2 1.5-.6 2.7-2.3 4.1-4.1"/>
+                  <path d="M16 15.5c4-.4 8 .1 8.5 3.1.4 2.4-2 4.2-4.4 3.2-1.5-.6-2.7-2.3-4.1-4.1"/>
+                  <path d="M16 15.5c-2.7 2.6-4.6 5.7-2.5 7.7 1.4 1.4 3.9 1.1 4.8-.8.7-1.5.1-4-.8-6.9"/>
+                  <path d="M16 15.5c2.7 2.6 4.6 5.7 2.5 7.7-1.4 1.4-3.9 1.1-4.8-.8"/>
+                  <path d="M16 15.5v12"/>
+                </svg>
+              </div>
+              <p class="wc-benefit__title">Advanced<br />Technology</p>
+            </div>
+
+            <div class="wc-benefit" tabindex="0">
+              <div class="wc-benefit__icon">
+                <svg viewBox="0 0 32 32" aria-hidden="true">
+                  <path d="M16 3.5 27 8v7.2c0 6.5-4.6 10.7-11 13.3C9.6 25.9 5 21.7 5 15.2V8l11-4.5Z"/>
+                  <path d="m11.5 15.5 3 3 6-6.5"/>
+                </svg>
+              </div>
+              <p class="wc-benefit__title">Safe &amp;<br />Non-Invasive</p>
+            </div>
+
+            <div class="wc-benefit" tabindex="0">
+              <div class="wc-benefit__icon">
+                <svg viewBox="0 0 32 32" aria-hidden="true">
+                  <path d="M16 27 5.2 16.8C-1 10.5 6.8 2.8 12.3 7c1.5 1.1 2.6 2.5 3.7 4.1C17.1 9.5 18.2 8.1 19.7 7c5.5-4.2 13.3 3.5 7.1 9.8L16 27Z"/>
+                  <path d="M4 16h7l2.5-4 4.2 8 2.6-4H28"/>
+                </svg>
+              </div>
+              <p class="wc-benefit__title">Relaxation &amp;<br />Rejuvenation</p>
+            </div>
+
+            <div class="wc-benefit" tabindex="0">
+              <div class="wc-benefit__icon">
+                <svg viewBox="0 0 32 32" aria-hidden="true">
+                  <path d="M27.5 4.5C16 4.1 7 8.1 7 17.3c0 4.2 3 7 6.8 7 9.1 0 13.1-9.1 13.7-19.8Z"/>
+                  <path d="M4 28c4.5-8.4 10.3-13.2 18-17"/>
+                </svg>
+              </div>
+              <p class="wc-benefit__title">Better<br />Everyday Living</p>
+            </div>
+          </div>
+        </div>
+
+        <a href="wellness-services.html" class="wc-home-wellness__btn">Explore Our Wellness Solutions →</a>
+      </div>
+
+      <div class="wc-home-wellness__media">
+        <img src="assets/images/wellness-ballerina.jpg" alt="Advanced Wellness &amp; Mobility" width="1024" height="683" loading="lazy" />
+      </div>
+    </section>
+
+    <!-- 7. PATIENT STORIES / REVIEWS -->
+    <section class="wellcaire-reviews-6d93119f" style="--slider-speed: 30000ms;">
+      <div class="wc-header">
+        <div class="wc-label"><span class="wc-line wc-bg-primary"></span>PATIENT STORIES</div>
+        <h2 class="wc-heading wc-text-dark">Real People. <span class="wc-primary">Real Progress.</span></h2>
+        <p class="wc-desc">Discover how personalised physiotherapy care can help you move better, feel stronger and get back to doing what you love.</p>
+      </div>
+
+      <div class="wc-slider-wrap">
+        <div class="wc-slider-track">
+          <div class="wc-card">
+            <div class="wc-card-stars wc-primary">★★★★★</div>
+            <p class="wc-card-review">"I was struggling with lower back discomfort that affected my daily routine. The personalised exercises and guidance helped me focus on improving my movement and flexibility."</p>
+            <div class="wc-card-user">
+              <img src="assets/images/placeholder.png" alt="Rahul Mehta" />
+              <div><h4 class="wc-text-dark">Rahul Mehta</h4><span>Back Pain Care</span></div>
+            </div>
+            <img class="wc-card-img" src="assets/images/placeholder.png" alt="Patient progress" />
+          </div>
+          <div class="wc-card">
+            <div class="wc-card-stars wc-primary">★★★★★</div>
+            <p class="wc-card-review">"Great experience! Highly recommended."</p>
+            <div class="wc-card-user">
+              <img src="assets/images/placeholder.png" alt="Priya Sharma" />
+              <div><h4 class="wc-text-dark">Priya Sharma</h4><span>Knee Rehabilitation</span></div>
+            </div>
+            <img class="wc-card-img" src="assets/images/placeholder.png" alt="Patient progress" />
+          </div>
+          <div class="wc-card">
+            <div class="wc-card-stars wc-primary">★★★★★</div>
+            <p class="wc-card-review">"Great experience! Highly recommended."</p>
+            <div class="wc-card-user">
+              <img src="assets/images/placeholder.png" alt="Amit Verma" />
+              <div><h4 class="wc-text-dark">Amit Verma</h4><span>Shoulder Rehabilitation</span></div>
+            </div>
+            <img class="wc-card-img" src="assets/images/placeholder.png" alt="Patient progress" />
+          </div>
+          <div class="wc-card">
+            <div class="wc-card-stars wc-primary">★★★★★</div>
+            <p class="wc-card-review">"Great experience! Highly recommended."</p>
+            <div class="wc-card-user">
+              <img src="assets/images/placeholder.png" alt="Neha Kapoor" />
+              <div><h4 class="wc-text-dark">Neha Kapoor</h4><span>Neck Pain Care</span></div>
+            </div>
+            <img class="wc-card-img" src="assets/images/placeholder.png" alt="Patient progress" />
+          </div>
+          <div class="wc-card">
+            <div class="wc-card-stars wc-primary">★★★★★</div>
+            <p class="wc-card-review">"Great experience! Highly recommended."</p>
+            <div class="wc-card-user">
+              <img src="assets/images/placeholder.png" alt="Arjun Malhotra" />
+              <div><h4 class="wc-text-dark">Arjun Malhotra</h4><span>Mobility Rehabilitation</span></div>
+            </div>
+            <img class="wc-card-img" src="assets/images/placeholder.png" alt="Patient progress" />
+          </div>
+          <div class="wc-card">
+            <div class="wc-card-stars wc-primary">★★★★★</div>
+            <p class="wc-card-review">"Great experience! Highly recommended."</p>
+            <div class="wc-card-user">
+              <img src="assets/images/placeholder.png" alt="Simran Kaur" />
+              <div><h4 class="wc-text-dark">Simran Kaur</h4><span>Physiotherapy Care</span></div>
+            </div>
+            <img class="wc-card-img" src="assets/images/placeholder.png" alt="Patient progress" />
+          </div>
+
+          <!-- Duplicate set for seamless loop -->
+          <div class="wc-card" aria-hidden="true">
+            <div class="wc-card-stars wc-primary">★★★★★</div>
+            <p class="wc-card-review">"I was struggling with lower back discomfort that affected my daily routine. The personalised exercises and guidance helped me focus on improving my movement and flexibility."</p>
+            <div class="wc-card-user">
+              <img src="assets/images/placeholder.png" alt="" />
+              <div><h4 class="wc-text-dark">Rahul Mehta</h4><span>Back Pain Care</span></div>
+            </div>
+            <img class="wc-card-img" src="assets/images/placeholder.png" alt="" />
+          </div>
+          <div class="wc-card" aria-hidden="true">
+            <div class="wc-card-stars wc-primary">★★★★★</div>
+            <p class="wc-card-review">"Great experience! Highly recommended."</p>
+            <div class="wc-card-user">
+              <img src="assets/images/placeholder.png" alt="" />
+              <div><h4 class="wc-text-dark">Priya Sharma</h4><span>Knee Rehabilitation</span></div>
+            </div>
+            <img class="wc-card-img" src="assets/images/placeholder.png" alt="" />
+          </div>
+          <div class="wc-card" aria-hidden="true">
+            <div class="wc-card-stars wc-primary">★★★★★</div>
+            <p class="wc-card-review">"Great experience! Highly recommended."</p>
+            <div class="wc-card-user">
+              <img src="assets/images/placeholder.png" alt="" />
+              <div><h4 class="wc-text-dark">Amit Verma</h4><span>Shoulder Rehabilitation</span></div>
+            </div>
+            <img class="wc-card-img" src="assets/images/placeholder.png" alt="" />
+          </div>
+          <div class="wc-card" aria-hidden="true">
+            <div class="wc-card-stars wc-primary">★★★★★</div>
+            <p class="wc-card-review">"Great experience! Highly recommended."</p>
+            <div class="wc-card-user">
+              <img src="assets/images/placeholder.png" alt="" />
+              <div><h4 class="wc-text-dark">Neha Kapoor</h4><span>Neck Pain Care</span></div>
+            </div>
+            <img class="wc-card-img" src="assets/images/placeholder.png" alt="" />
+          </div>
+          <div class="wc-card" aria-hidden="true">
+            <div class="wc-card-stars wc-primary">★★★★★</div>
+            <p class="wc-card-review">"Great experience! Highly recommended."</p>
+            <div class="wc-card-user">
+              <img src="assets/images/placeholder.png" alt="" />
+              <div><h4 class="wc-text-dark">Arjun Malhotra</h4><span>Mobility Rehabilitation</span></div>
+            </div>
+            <img class="wc-card-img" src="assets/images/placeholder.png" alt="" />
+          </div>
+          <div class="wc-card" aria-hidden="true">
+            <div class="wc-card-stars wc-primary">★★★★★</div>
+            <p class="wc-card-review">"Great experience! Highly recommended."</p>
+            <div class="wc-card-user">
+              <img src="assets/images/placeholder.png" alt="" />
+              <div><h4 class="wc-text-dark">Simran Kaur</h4><span>Physiotherapy Care</span></div>
+            </div>
+            <img class="wc-card-img" src="assets/images/placeholder.png" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. YOUR PERSONALISED CARE JOURNEY -->
+    <section id="wc-care-journey">
+      <div class="wcj-panel">
+        <div class="wcj-deco wcj-deco-left"></div>
+        <div class="wcj-deco wcj-deco-right"></div>
+        <div class="wcj-dots"></div>
+
+        <div class="wcj-layout">
+          <div class="wcj-intro wcj-reveal">
+            <div class="wcj-main-icon">
+              <i class="fa-solid fa-people-group" aria-hidden="true"></i>
+            </div>
+            <div class="wcj-eyebrow">YOUR CARE JOURNEY</div>
+            <h2>Your Personalised <span>Care Journey</span></h2>
+            <p class="wcj-lead">From your first assessment to better everyday movement, every step is designed around you.</p>
+            <div class="wcj-divider"></div>
+            <p class="wcj-support">Personalised physiotherapy care, guided by your needs, treatment goals and progress.</p>
+          </div>
+
+          <div class="wcj-journey" aria-label="Four steps in your care journey">
+            <svg class="wcj-path" viewBox="0 0 700 650" preserveAspectRatio="none" fill="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="wcjJourneyGradient" x1="30" y1="620" x2="670" y2="40" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#119DA8" />
+                  <stop offset="50%" stop-color="#0788D8" />
+                  <stop offset="100%" stop-color="#075A92" />
+                </linearGradient>
+              </defs>
+              <path class="wcj-path-glow" d="M35 620 H105 C180 620 205 540 265 490 S340 390 390 340 S460 245 510 200 S575 75 665 45" />
+              <path class="wcj-path-line" d="M35 620 H105 C180 620 205 540 265 490 S340 390 390 340 S460 245 510 200 S575 75 665 45" />
+            </svg>
+
+            <article class="wcj-card wcj-card-1 wcj-reveal" tabindex="0">
+              <div class="wcj-card-icon wcj-icon-teal"><i class="fa-solid fa-clipboard-check" aria-hidden="true"></i></div>
+              <div class="wcj-card-content">
+                <span class="wcj-step-label">1. INITIAL ASSESSMENT</span>
+                <h3>Understand Your Needs</h3>
+                <p>Discuss your symptoms, movement concerns and individual care needs.</p>
+              </div>
+              <span class="wcj-marker" aria-hidden="true"></span>
+            </article>
+
+            <article class="wcj-card wcj-card-2 wcj-reveal" tabindex="0">
+              <div class="wcj-card-icon wcj-icon-blue"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i></div>
+              <div class="wcj-card-content">
+                <span class="wcj-step-label">2. PERSONALISED CARE PLAN</span>
+                <h3>Your Tailored Plan</h3>
+                <p>Get a treatment plan designed around your assessment, goals and lifestyle.</p>
+              </div>
+              <span class="wcj-marker" aria-hidden="true"></span>
+            </article>
+
+            <article class="wcj-card wcj-card-3 wcj-reveal" tabindex="0">
+              <div class="wcj-card-icon wcj-icon-purple"><i class="fa-solid fa-person-walking" aria-hidden="true"></i></div>
+              <div class="wcj-card-content">
+                <span class="wcj-step-label">3. GUIDED TREATMENT</span>
+                <h3>Expert-Led Care</h3>
+                <p>Follow personalised physiotherapy and rehabilitation exercises.</p>
+              </div>
+              <span class="wcj-marker" aria-hidden="true"></span>
+            </article>
+
+            <article class="wcj-card wcj-card-4 wcj-reveal" tabindex="0">
+              <div class="wcj-card-icon wcj-icon-teal"><i class="fa-solid fa-person-rays" aria-hidden="true"></i></div>
+              <div class="wcj-card-content">
+                <span class="wcj-step-label">4. PROGRESS &amp; RECOVERY</span>
+                <h3>Move Forward With Confidence</h3>
+                <p>Track your progress and adjust your care plan for long-term wellbeing.</p>
+              </div>
+              <span class="wcj-marker" aria-hidden="true"></span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. APPOINTMENT SECTION -->
+    <section class="wc-appointment-section" id="book-appointment">
+      <div id="wc-appointment-left">
+        <div class="wc-left-dots"></div>
+        <span class="wc-left-eyebrow">YOUR WELLNESS STARTS HERE</span>
+        <h2>Take the First Step<br />Towards <span>Better Health</span></h2>
+        <p class="wc-left-description">Book an appointment with our expert physiotherapists and get personalised care for a healthier, more active life.</p>
+
+        <div class="wc-left-contact">
+          <a href="tel:+919876543210" class="wc-left-contact-item">
+            <span class="wc-left-contact-icon"><i class="fa-solid fa-phone" aria-hidden="true"></i></span>
+            <span class="wc-left-contact-copy">
+              <strong>+91 98765 43210</strong>
+              <small>Mon – Sat, 9:00 AM – 7:00 PM</small>
+            </span>
+          </a>
+
+          <a href="mailto:info@wellcaire.com" class="wc-left-contact-item">
+            <span class="wc-left-contact-icon"><i class="fa-solid fa-envelope" aria-hidden="true"></i></span>
+            <span class="wc-left-contact-copy">
+              <strong>info@wellcaire.com</strong>
+              <small>We reply within 24 hours</small>
+            </span>
+          </a>
+
+          <a href="https://www.google.com/maps/search/?api=1&query=123+Wellness+Street+New+Delhi+India" target="_blank" rel="noopener noreferrer" class="wc-left-contact-item">
+            <span class="wc-left-contact-icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></span>
+            <span class="wc-left-contact-copy">
+              <strong>123 Wellness Street,<br />New Delhi, India</strong>
+              <small>Get directions</small>
+            </span>
+          </a>
+        </div>
+
+        <div class="wc-left-social">
+          <span class="wc-left-social-title">Follow Us</span>
+          <div class="wc-left-social-links">
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="wc-left-social-icon wc-left-facebook" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="wc-left-social-icon wc-left-instagram" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="wc-left-social-icon wc-left-linkedin" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+            <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" class="wc-left-social-icon wc-left-youtube" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="wc-appointment-card">
+        <form class="wc-appointment-form" data-wc-form="appointment">
+          <div>
+            <input type="text" name="name" class="wc-field-input" placeholder="Name" aria-label="Name" />
+          </div>
+          <div>
+            <input type="tel" name="phone" class="wc-field-input" placeholder="phone number" aria-label="Phone number" required pattern="[0-9()#&+\-*=.\s]+" />
+          </div>
+          <div>
+            <input type="email" name="email" class="wc-field-input" placeholder="Email" aria-label="Email" required />
+          </div>
+          <div>
+            <select name="service" class="wc-field-input" aria-label="Select service" required>
+              <option value="Physiotherapy Consultation">Physiotherapy Consultation</option>
+              <option value="Back &amp; Neck Pain">Back &amp; Neck Pain</option>
+              <option value="Orthopaedic Physiotherapy">Orthopaedic Physiotherapy</option>
+              <option value="Neurological Physiotherapy">Neurological Physiotherapy</option>
+              <option value="Sports Injury Rehabilitation">Sports Injury Rehabilitation</option>
+              <option value="Post-Surgery Rehabilitation">Post-Surgery Rehabilitation</option>
+              <option value="Home Physiotherapy">Home Physiotherapy</option>
+              <option value="Pain Management">Pain Management</option>
+              <option value="Wellness &amp; Preventive Care">Wellness &amp; Preventive Care</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+          <div>
+            <input type="date" name="date" class="wc-field-input" aria-label="Appointment Date" required />
+          </div>
+          <div>
+            <input type="time" name="time" class="wc-field-input" aria-label="Preferred Time" required />
+          </div>
+          <div class="wc-appointment-form__full">
+            <textarea name="message" class="wc-field-input" rows="4" placeholder="Message" aria-label="Message" required></textarea>
+          </div>
+          <div class="wc-appointment-form__full">
+            <button type="submit" class="wc-appointment-submit">Send</button>
+          </div>
+          <div class="form-feedback" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- SHARED FOOTER -->
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__grid">
+        <div class="site-footer__col">
+          <div class="site-footer__brand">
+            <h3>Wellcaire</h3>
+            <h6>HEALTHIER TOMORROW</h6>
+            <p>Wellcaire offers trusted physiotherapy, wellness, and rehabilitation products to support your daily mobility and recovery journey.</p>
+          </div>
+
+          <ul class="site-footer__contact-list">
+            <li>
+              <svg viewBox="0 0 384 512" aria-hidden="true"><path d="M172.268 501.67C26.97 291.031 0 269.413 0 192 0 85.961 85.961 0 192 0s192 85.961 192 192c0 77.413-26.97 99.031-172.268 309.67-9.535 13.774-29.93 13.773-39.464 0zM192 272c44.183 0 80-35.817 80-80s-35.817-80-80-80-80 35.817-80 80 35.817 80 80 80z"/></svg>
+              <span>3rd Floor, Jyanshu Height, Tigri, Ghaziabad, UP 201009, India</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 512 512" aria-hidden="true"><path d="M497.39 361.8l-112-48a24 24 0 0 0-28 6.9l-49.6 60.6A370.66 370.66 0 0 1 130.6 204.11l60.6-49.6a23.94 23.94 0 0 0 6.9-28l-48-112A24.16 24.16 0 0 0 122.6.61l-104 24A24 24 0 0 0 0 48c0 256.5 207.9 464 464 464a24 24 0 0 0 23.4-18.6l24-104a24.29 24.29 0 0 0-14.01-27.6z"/></svg>
+              <span>+91 (120) 456-7890</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 512 512" aria-hidden="true"><path d="M464 64H48C21.49 64 0 85.49 0 112v288c0 26.51 21.49 48 48 48h416c26.51 0 48-21.49 48-48V112c0-26.51-21.49-48-48-48zm0 48v40.805c-22.422 18.259-58.168 46.651-134.587 106.49-16.841 13.247-50.201 45.072-73.413 44.701-23.208.375-56.579-31.459-73.413-44.701C106.18 199.465 70.425 171.067 48 152.805V112h416zM48 400V214.398c22.914 18.251 55.409 43.862 104.938 82.646 21.857 17.205 60.134 55.186 103.062 54.955 42.717.231 80.509-37.199 103.053-54.947 49.528-38.783 82.032-64.401 104.947-82.653V400H48z"/></svg>
+              <span>support@wellcaire.com</span>
+            </li>
+          </ul>
+
+          <div class="site-footer__socials">
+            <a class="site-footer__social-btn" href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+              <svg viewBox="0 0 320 512" aria-hidden="true"><path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"/></svg>
+            </a>
+            <a class="site-footer__social-btn" href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <svg viewBox="0 0 448 512" aria-hidden="true"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg>
+            </a>
+            <a class="site-footer__social-btn" href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <svg viewBox="0 0 448 512" aria-hidden="true"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg>
+            </a>
+            <a class="site-footer__social-btn" href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+              <svg viewBox="0 0 576 512" aria-hidden="true"><path d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z"/></svg>
+            </a>
+            <a class="site-footer__social-btn" href="https://whatsapp.com" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+              <svg viewBox="0 0 448 512" aria-hidden="true"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="site-footer__col">
+          <h4 class="site-footer__heading">Shop by Category</h4>
+          <hr class="site-footer__divider" />
+          <ul class="site-footer__links">
+            <li><a href="physiotherapy.html"><svg viewBox="0 0 320 512" aria-hidden="true"><path d="M285.476 272.971L91.132 467.314c-9.373 9.373-24.569 9.373-33.941 0l-22.667-22.667c-9.357-9.357-9.375-24.522-.04-33.901L188.505 256 34.484 101.255c-9.335-9.379-9.317-24.544.04-33.901l22.667-22.667c9.373-9.373 24.569-9.373 33.941 0L285.475 239.03c9.373 9.372 9.373 24.568.001 33.941z"/></svg><span>Physiotherapy Aids</span></a></li>
+            <li><a href="wellness-services.html"><svg viewBox="0 0 320 512" aria-hidden="true"><path d="M285.476 272.971L91.132 467.314c-9.373 9.373-24.569 9.373-33.941 0l-22.667-22.667c-9.357-9.357-9.375-24.522-.04-33.901L188.505 256 34.484 101.255c-9.335-9.379-9.317-24.544.04-33.901l22.667-22.667c9.373-9.373 24.569-9.373 33.941 0L285.475 239.03c9.373 9.372 9.373 24.568.001 33.941z"/></svg><span>Wellness Products</span></a></li>
+            <li><a href="physiotherapy.html"><svg viewBox="0 0 320 512" aria-hidden="true"><path d="M285.476 272.971L91.132 467.314c-9.373 9.373-24.569 9.373-33.941 0l-22.667-22.667c-9.357-9.357-9.375-24.522-.04-33.901L188.505 256 34.484 101.255c-9.335-9.379-9.317-24.544.04-33.901l22.667-22.667c9.373-9.373 24.569-9.373 33.941 0L285.475 239.03c9.373 9.372 9.373 24.568.001 33.941z"/></svg><span>Rehabilitation Care</span></a></li>
+            <li><a href="conditions-we-treat.html"><svg viewBox="0 0 320 512" aria-hidden="true"><path d="M285.476 272.971L91.132 467.314c-9.373 9.373-24.569 9.373-33.941 0l-22.667-22.667c-9.357-9.357-9.375-24.522-.04-33.901L188.505 256 34.484 101.255c-9.335-9.379-9.317-24.544.04-33.901l22.667-22.667c9.373-9.373 24.569-9.373 33.941 0L285.475 239.03c9.373 9.372 9.373 24.568.001 33.941z"/></svg><span>Orthopedic Supports</span></a></li>
+            <li><a href="conditions-we-treat.html"><svg viewBox="0 0 320 512" aria-hidden="true"><path d="M285.476 272.971L91.132 467.314c-9.373 9.373-24.569 9.373-33.941 0l-22.667-22.667c-9.357-9.357-9.375-24.522-.04-33.901L188.505 256 34.484 101.255c-9.335-9.379-9.317-24.544.04-33.901l22.667-22.667c9.373-9.373 24.569-9.373 33.941 0L285.475 239.03c9.373 9.372 9.373 24.568.001 33.941z"/></svg><span>Mobility Equipment</span></a></li>
+          </ul>
+        </div>
+
+        <div class="site-footer__col">
+          <h4 class="site-footer__heading">Quick Links</h4>
+          <hr class="site-footer__divider" />
+          <ul class="site-footer__links">
+            <li><a href="about-us.html"><svg viewBox="0 0 320 512" aria-hidden="true"><path d="M285.476 272.971L91.132 467.314c-9.373 9.373-24.569 9.373-33.941 0l-22.667-22.667c-9.357-9.357-9.375-24.522-.04-33.901L188.505 256 34.484 101.255c-9.335-9.379-9.317-24.544.04-33.901l22.667-22.667c9.373-9.373 24.569-9.373 33.941 0L285.475 239.03c9.373 9.372 9.373 24.568.001 33.941z"/></svg><span>About Wellcaire</span></a></li>
+            <li><a href="physiotherapy.html"><svg viewBox="0 0 320 512" aria-hidden="true"><path d="M285.476 272.971L91.132 467.314c-9.373 9.373-24.569 9.373-33.941 0l-22.667-22.667c-9.357-9.357-9.375-24.522-.04-33.901L188.505 256 34.484 101.255c-9.335-9.379-9.317-24.544.04-33.901l22.667-22.667c9.373-9.373 24.569-9.373 33.941 0L285.475 239.03c9.373 9.372 9.373 24.568.001 33.941z"/></svg><span>Featured Products</span></a></li>
+            <li><a href="wellness-services.html"><svg viewBox="0 0 320 512" aria-hidden="true"><path d="M285.476 272.971L91.132 467.314c-9.373 9.373-24.569 9.373-33.941 0l-22.667-22.667c-9.357-9.357-9.375-24.522-.04-33.901L188.505 256 34.484 101.255c-9.335-9.379-9.317-24.544.04-33.901l22.667-22.667c9.373-9.373 24.569-9.373 33.941 0L285.475 239.03c9.373 9.372 9.373 24.568.001 33.941z"/></svg><span>Wellness Blog</span></a></li>
+            <li><a href="conditions-we-treat.html"><svg viewBox="0 0 320 512" aria-hidden="true"><path d="M285.476 272.971L91.132 467.314c-9.373 9.373-24.569 9.373-33.941 0l-22.667-22.667c-9.357-9.357-9.375-24.522-.04-33.901L188.505 256 34.484 101.255c-9.335-9.379-9.317-24.544.04-33.901l22.667-22.667c9.373-9.373 24.569-9.373 33.941 0L285.475 239.03c9.373 9.372 9.373 24.568.001 33.941z"/></svg><span>Shipping Policies</span></a></li>
+            <li><a href="contact.html"><svg viewBox="0 0 320 512" aria-hidden="true"><path d="M285.476 272.971L91.132 467.314c-9.373 9.373-24.569 9.373-33.941 0l-22.667-22.667c-9.357-9.357-9.375-24.522-.04-33.901L188.505 256 34.484 101.255c-9.335-9.379-9.317-24.544.04-33.901l22.667-22.667c9.373-9.373 24.569-9.373 33.941 0L285.475 239.03c9.373 9.372 9.373 24.568.001 33.941z"/></svg><span>Contact Support</span></a></li>
+          </ul>
+        </div>
+
+        <div class="site-footer__col">
+          <h4 class="site-footer__heading">Newsletter</h4>
+          <hr class="site-footer__divider" />
+          <p class="site-footer__newsletter-desc">Subscribe to receive clinical tips, wellness resources, and exclusive offers on premium medical gear.</p>
+          <form class="site-footer__newsletter-form" data-wc-form="newsletter">
+            <input type="email" name="email" placeholder="Enter your email address..." aria-label="Email address" required />
+            <button type="submit">Subscribe Now</button>
+            <div class="form-feedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+
+      <div class="site-footer__copyright">
+        <p>© 2024 Wellcaire. All rights reserved. Designed for healing.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
