@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Contact – WELLCAIRE</title>
+  <title>Contact Us – WELLCAIRE</title>
   <link rel="icon" href="assets/images/favicon.png" sizes="150x150" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -21,6 +21,7 @@
         <a href="index.html" class="site-header__logo" aria-label="Wellcaire Home">
           <img src="assets/images/logo.png" alt="Wellcaire Healthcare Wellness Logo" width="163" height="54" />
         </a>
+
         <div class="site-header__nav-wrap">
           <nav class="site-nav" aria-label="Main menu">
             <ul class="site-nav__list">
@@ -38,10 +39,9 @@
                   <li><a class="site-nav__dropdown-link" href="physiotherapy-home.html"><span>Home Physiotherapy</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li>
                 </ul>
               </li>
-              <li class="site-nav__item"><a class="site-nav__link" href="wellness-services.html">Wellness Services</a></li>
               <li class="site-nav__item site-nav__item--has-dropdown">
-                <a class="site-nav__link" href="wellness-infrared-sauna.html" aria-haspopup="true">Machine-Based Wellness <i class="fa-solid fa-chevron-down site-nav__caret" aria-hidden="true"></i></a>
-                <ul class="site-nav__dropdown" aria-label="Machine-Based Wellness services">
+                <a class="site-nav__link" href="wellness-services.html" aria-haspopup="true">Wellness <i class="fa-solid fa-chevron-down site-nav__caret" aria-hidden="true"></i></a>
+                <ul class="site-nav__dropdown" aria-label="Wellness services">
                   <li><a class="site-nav__dropdown-link" href="wellness-infrared-sauna.html"><span>Infrared Sauna Therapy</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li>
                   <li><a class="site-nav__dropdown-link" href="wellness-cryotherapy.html"><span>Cryotherapy</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li>
                   <li><a class="site-nav__dropdown-link" href="wellness-red-light.html"><span>Red Light Therapy</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li>
@@ -52,11 +52,12 @@
                   <li><a class="site-nav__dropdown-link" href="wellness-body-composition.html"><span>Body Composition &amp; Metabolic Assessment</span><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a></li>
                 </ul>
               </li>
-              <li class="site-nav__item"><a class="site-nav__link" href="conditions-we-treat.html">Conditions We Treat</a></li>
               <li class="site-nav__item"><a class="site-nav__link is-active" href="contact.html">Contact</a></li>
             </ul>
           </nav>
-          <a href="contact.html" class="wellcaire-book-appointment">Book Appointment</a>
+
+          <a href="contact.html" class="wellcaire-book-appointment" aria-label="Book an Appointment">Book Appointment</a>
+
           <button class="site-header__toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M4 7.5h16v1.5H4z"></path>
@@ -68,6 +69,7 @@
     </div>
   </header>
 
+  <!-- MOBILE MENU DRAWER -->
   <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true" role="dialog" aria-label="Mobile menu">
     <div class="mobile-drawer__head">
       <img src="assets/images/logo.png" alt="Wellcaire Logo" />
@@ -98,11 +100,10 @@
           <li><a class="mobile-drawer__sublink" href="physiotherapy-home.html">Home Physiotherapy</a></li>
         </ul>
       </li>
-      <li><a class="mobile-drawer__link" href="wellness-services.html">Wellness Services</a></li>
       <li class="mobile-drawer__group">
         <div class="mobile-drawer__row">
-          <a class="mobile-drawer__link" href="wellness-infrared-sauna.html">Machine-Based Wellness</a>
-          <button class="mobile-drawer__subtoggle" type="button" aria-label="Toggle Machine-Based Wellness services" aria-expanded="false" aria-controls="mobile-sub-wellness">
+          <a class="mobile-drawer__link" href="wellness-services.html">Wellness</a>
+          <button class="mobile-drawer__subtoggle" type="button" aria-label="Toggle Wellness services" aria-expanded="false" aria-controls="mobile-sub-wellness">
             <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
           </button>
         </div>
@@ -117,70 +118,176 @@
           <li><a class="mobile-drawer__sublink" href="wellness-body-composition.html">Body Composition &amp; Metabolic Assessment</a></li>
         </ul>
       </li>
-      <li><a class="mobile-drawer__link" href="conditions-we-treat.html">Conditions We Treat</a></li>
       <li><a class="mobile-drawer__link is-active" href="contact.html">Contact</a></li>
     </ul>
     <a href="contact.html" class="wellcaire-book-appointment mobile-drawer__cta">Book Appointment</a>
   </div>
 
   <main id="main-content">
-    <!-- GET IN TOUCH FORM SECTION -->
-    <section class="contact-form-section wc-fade-up">
-      <div class="contact-form-wrap">
-        <h2 class="contact-form-title">Get in Touch</h2>
-        <div class="hts-contact-form">
-          <form data-wc-form="contact">
-            <label for="contact-name">Name</label>
-            <input type="text" id="contact-name" name="name" placeholder="What's your name?" required />
-
-            <label for="contact-email">Email</label>
-            <input type="email" id="contact-email" name="email" placeholder="What's your email?" required />
-
-            <label for="contact-date">Date</label>
-            <input type="date" id="contact-date" name="date" required />
-
-            <label for="contact-message">Message</label>
-            <textarea id="contact-message" name="message" placeholder="Write your message..." required></textarea>
-
-            <div class="hts-privacy-agree">
-              <label>
-                <input type="checkbox" name="privacy_policy" required />
-                <span>I consent to use of provided personal data for the purpose of responding to the request as described in <a href="contact.html">Privacy Policy</a> which I have read. I may withdraw my consent at any time.</span>
-              </label>
-            </div>
-
-            <input type="submit" value="Send Message" />
-            <div class="form-feedback" role="status" aria-live="polite"></div>
-          </form>
+    <!-- CONTACT HERO -->
+    <section class="contact-hero">
+      <div class="contact-hero__inner">
+        <div>
+          <p class="contact-hero__eyebrow">GET IN TOUCH WITH WELLCAIRE</p>
+          <h1 class="contact-hero__title">Start Your Journey to <span>Pain-Free Living</span></h1>
+          <p class="contact-hero__desc">Whether you need orthopedic physiotherapy, sports recovery, home visits, or wellness therapy sessions, our specialists are ready to build a tailored care plan for you.</p>
+          <div class="contact-hero__badges">
+            <span class="contact-hero__badge"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i> Same-Day Scheduling</span>
+            <span class="contact-hero__badge"><i class="fa-solid fa-house-medical" aria-hidden="true"></i> Home Visits Available</span>
+            <span class="contact-hero__badge"><i class="fa-solid fa-user-doctor" aria-hidden="true"></i> Certified Physiotherapists</span>
+          </div>
+        </div>
+        <div class="contact-hero__media">
+          <img src="assets/images/physio-cta-strip.jpg" alt="Wellcaire Physiotherapy and Wellness Clinic" />
+          <div class="contact-hero__media-chip">
+            <i class="fa-solid fa-headset" aria-hidden="true"></i>
+            <span>Quick Response Within 24 Hours</span>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- FIND US & MAP SECTION -->
-    <section class="contact-find-us wc-fade-up">
-      <div class="wc-container">
-        <div class="contact-find-us__grid">
-          <div class="contact-find-us__info">
-            <h2 class="find-title">Find Us</h2>
-            <p class="find-desc">Visit our centre for personalized physiotherapy and wellness.</p>
+    <!-- CONTACT INFO CARDS -->
+    <section class="contact-info-section wc-fade-up">
+      <div class="contact-info-grid">
+        <article class="contact-info-card">
+          <div class="contact-info-card__icon" aria-hidden="true"><i class="fa-solid fa-location-dot"></i></div>
+          <h3>Visit Our Clinic</h3>
+          <p>3rd Floor, Jyanshu Height, Tigri, Ghaziabad, UP 201009, India</p>
+        </article>
+        <article class="contact-info-card">
+          <div class="contact-info-card__icon" aria-hidden="true"><i class="fa-solid fa-phone-volume"></i></div>
+          <h3>Call Us Directly</h3>
+          <a href="tel:+911204567890">+91 (120) 456-7890</a>
+          <p>Speak directly with our care desk</p>
+        </article>
+        <article class="contact-info-card">
+          <div class="contact-info-card__icon" aria-hidden="true"><i class="fa-solid fa-envelope-open-text"></i></div>
+          <h3>Email Support</h3>
+          <a href="mailto:support@wellcaire.com">support@wellcaire.com</a>
+          <p>Send reports or care enquiries</p>
+        </article>
+        <article class="contact-info-card">
+          <div class="contact-info-card__icon" aria-hidden="true"><i class="fa-solid fa-clock"></i></div>
+          <h3>Clinic Hours</h3>
+          <p>Mon – Sat: 9:00 AM – 6:00 PM</p>
+          <p>Home visits by appointment</p>
+        </article>
+      </div>
+    </section>
 
-            <h3>Address</h3>
-            <p class="find-val">Noida</p>
+    <!-- APPOINTMENT FORM + MAP & VISIT INFO -->
+    <section class="contact-main-section wc-fade-up">
+      <div class="contact-main-grid">
+        <div class="contact-card">
+          <div class="contact-card__head">
+            <p class="contact-card__eyebrow">BOOK AN APPOINTMENT OR ENQUIRE</p>
+            <h2 class="contact-form-title">Send Us a Message</h2>
+            <p class="contact-card__sub">Share your details and preferred date below. Our physiotherapy and wellness team will confirm your session promptly.</p>
+          </div>
+          <div class="hts-contact-form">
+            <form data-wc-form="contact">
+              <div class="contact-form-row">
+                <div class="contact-field">
+                  <label for="contact-name">Full Name</label>
+                  <input type="text" id="contact-name" name="name" placeholder="Enter your full name" required />
+                </div>
+                <div class="contact-field">
+                  <label for="contact-phone">Phone Number</label>
+                  <input type="tel" id="contact-phone" name="phone" placeholder="+91 98XXX XXXXX" required />
+                </div>
+              </div>
 
-            <h3>Hours</h3>
-            <p class="find-val">9am – 6pm</p>
+              <div class="contact-form-row">
+                <div class="contact-field">
+                  <label for="contact-email">Email Address</label>
+                  <input type="email" id="contact-email" name="email" placeholder="you@example.com" required />
+                </div>
+                <div class="contact-field">
+                  <label for="contact-date">Preferred Date</label>
+                  <input type="date" id="contact-date" name="date" required />
+                </div>
+              </div>
+
+              <div class="contact-field">
+                <label for="contact-service">Select Service / Therapy</label>
+                <select id="contact-service" name="service" required>
+                  <option value="">Choose a Physiotherapy or Wellness category...</option>
+                  <optgroup label="Physiotherapy">
+                    <option value="Orthopedic & Spine Physiotherapy">Orthopedic &amp; Spine Physiotherapy</option>
+                    <option value="Sports Injury Rehabilitation">Sports Injury Rehabilitation</option>
+                    <option value="Neurological Rehabilitation">Neurological Rehabilitation</option>
+                    <option value="Post-Surgical Rehabilitation">Post-Surgical Rehabilitation</option>
+                    <option value="Women's Health Physiotherapy">Women's Health Physiotherapy</option>
+                    <option value="Pediatric & Geriatric Physiotherapy">Pediatric &amp; Geriatric Physiotherapy</option>
+                    <option value="Pain Management & Advanced Physiotherapy">Pain Management &amp; Advanced Physiotherapy</option>
+                    <option value="Home Physiotherapy">Home Physiotherapy</option>
+                  </optgroup>
+                  <optgroup label="Wellness">
+                    <option value="Infrared Sauna Therapy">Infrared Sauna Therapy</option>
+                    <option value="Cryotherapy">Cryotherapy</option>
+                    <option value="Red Light Therapy">Red Light Therapy</option>
+                    <option value="Lymphatic Drainage Therapy">Lymphatic Drainage Therapy</option>
+                    <option value="Vibration Therapy">Vibration Therapy</option>
+                    <option value="Hydrotherapy">Hydrotherapy</option>
+                    <option value="EMS Body Stimulation">EMS Body Stimulation</option>
+                    <option value="Body Composition & Metabolic Assessment">Body Composition &amp; Metabolic Assessment</option>
+                  </optgroup>
+                </select>
+              </div>
+
+              <div class="contact-field">
+                <label for="contact-message">How Can We Help You?</label>
+                <textarea id="contact-message" name="message" placeholder="Tell us about your pain, injury, or wellness goals..." required></textarea>
+              </div>
+
+              <div class="hts-privacy-agree">
+                <label>
+                  <input type="checkbox" name="privacy_policy" required />
+                  <span>I consent to use of provided personal data for responding to my enquiry as described in our <a href="contact.html">Privacy Policy</a>.</span>
+                </label>
+              </div>
+
+              <button type="submit" class="contact-submit-btn">
+                <span>Book Appointment &amp; Send Message</span>
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </button>
+              <div class="form-feedback" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+
+        <aside class="contact-map-card">
+          <div class="contact-map-card__top">
+            <h2>Find Our Centre</h2>
+            <p>Conveniently located in Tigri, Ghaziabad / Noida NCR with modern physiotherapy suites, wellness equipment, and dedicated rehabilitation zones.</p>
+            <ul class="contact-perks">
+              <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> One-on-One Assessment</li>
+              <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Modern Rehab Equipment</li>
+              <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Hygiene-First Suites</li>
+              <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Home Physio Available</li>
+            </ul>
           </div>
 
           <div class="contact-find-us__map">
             <iframe
-              src="https://www.google.com/maps?q=Noida&output=embed"
+              src="https://www.google.com/maps?q=Tigri+Ghaziabad+Noida&output=embed"
               title="Wellcaire Location Map"
               allowfullscreen=""
               loading="lazy"
               referrerpolicy="no-referrer-when-downgrade"
             ></iframe>
           </div>
-        </div>
+
+          <div class="contact-map-actions">
+            <a class="contact-map-actions__call" href="tel:+911204567890">
+              <i class="fa-solid fa-phone" aria-hidden="true"></i> Call +91 (120) 456-7890
+            </a>
+            <a class="contact-map-actions__wa" href="https://whatsapp.com" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Chat on WhatsApp
+            </a>
+          </div>
+        </aside>
       </div>
     </section>
   </main>
